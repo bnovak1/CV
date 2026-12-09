@@ -187,15 +187,15 @@ design:
     left_margin: 0.5in
     right_margin: 0.5in
   section_titles:
-    space_above: 0.2cm
-    space_below: 0.2cm
+    space_above: 0.3cm
+    space_below: 0.3cm
   sections:
     allow_page_break: true
-    space_between_regular_entries: 0.1em
+    space_between_regular_entries: 0.8em
   entries:
     highlights:
-      space_between_items: 0em
-      space_above: 0em
+      space_between_items: 0.45em
+      space_above: 0.2em
   typography:
     line_spacing: 0.35em
     font_size:

@@ -311,7 +311,7 @@
   [
   ],
   main-column-second-row: [
-    - Molecular Dynamics Simulations of Biological Systems: Enzyme Conformational Change and Small Molecule (DNA) Sequencing, Southeastern LA Univ. Chemistry & Physics Seminar (2010). In Southeastern LA Univ. Chemistry & Physics Seminar; 2010.
+    - #strong[Molecular Dynamics Simulations of Biological Systems: Enzyme Conformational Change and Small Molecule (DNA) Sequencing]. In #emph[Southeastern LA Univ. Chemistry & Physics Seminar]; 2010.
 
   ],
 )
@@ -324,31 +324,31 @@
   [
   ],
   main-column-second-row: [
-    - Molecular Simulation of Single Nucleotides Moving through Nanoslits Composed of Self-Assembled Monolayers Terminated with Various Chemical Groups. Tong, X.; #emph[Novak, B.]; Moldovan, D. In ACS Spring National Meeting; 2018.
+    - #strong[Molecular Simulation of Single Nucleotides Moving through Nanoslits Composed of Self-Assembled Monolayers Terminated with Various Chemical Groups]. Tong, X.; Novak, B.; Moldovan, D. In #emph[ACS Spring National Meeting]; 2018.
 
-    - Properties of Liquid Ti Alloys from Electrostatic Levitation Experiments and Simulation. #emph[Novak, B.]; Raush, J.; Zhang, X.; Moldovan, D.; Meng, W.; Guo, S. In APS March Meeting; 2017.
+    - #strong[Properties of Liquid Ti Alloys from Electrostatic Levitation Experiments and Simulation]. Novak, B.; Raush, J.; Zhang, X.; Moldovan, D.; Meng, W.; Guo, S. In #emph[APS March Meeting]; 2017.
 
-    - Self-Assembly of Linear Peptide Analogs and Their Interaction with Lipid Bilayers Using MD Simulations. In #emph[Novak, B.]; Moldovan, D. 89th ACS Colloid & Surface Science Symposium; 2015.
+    - #strong[Self-Assembly of Linear Peptide Analogs and Their Interaction with Lipid Bilayers Using MD Simulations]. Novak, B.; Moldovan, D. In #emph[89th ACS Colloid & Surface Science Symposium]; 2015.
 
-    - MD Simulations of Cationic Linear Peptide Analogs: Self-Assembly and Interaction with DPPC and DPPC\/DPPS Lipid Bilayers. #emph[Novak, B. R.]; Lin, J.; Moldovan, D. In ACS Fall National Meeting; 2014.
+    - #strong[MD Simulations of Cationic Linear Peptide Analogs: Self-Assembly and Interaction with DPPC and DPPC\/DPPS Lipid Bilayers]. Novak, B. R.; Lin, J.; Moldovan, D. In #emph[ACS Fall National Meeting]; 2014.
 
-    - Interaction of Cationic Linear Peptide Analogs with Negatively Charged Lipid Bilayers Studied with Molecular Dynamics Simulations. #emph[Novak, B. R.]; Lin, J.; Moldovan, D. In ACS Spring National Meeting; 2013.
+    - #strong[Interaction of Cationic Linear Peptide Analogs with Negatively Charged Lipid Bilayers Studied with Molecular Dynamics Simulations]. Novak, B. R.; Lin, J.; Moldovan, D. In #emph[ACS Spring National Meeting]; 2013.
 
-    - Interaction of PLGA nanoparticles with a DMPC bilayer studied using molecular dynamics simulations. #emph[Novak, B.]; Astete, C.; Sabliov, C.; Moldovan, D. In APS March Meeting; 2012.
+    - #strong[Interaction of PLGA nanoparticles with a DMPC bilayer studied using molecular dynamics simulations]. Novak, B.; Astete, C.; Sabliov, C.; Moldovan, D. In #emph[APS March Meeting]; 2012.
 
-    - Simulations of Single DNA Nucleotide Transport Through Nanoslits. #emph[Novak, B.]; Xia, K.; Moldovan, D.; Nikitopoulos, D.; Soper, S. In APS March Meeting; 2011.
+    - #strong[Simulations of Single DNA Nucleotide Transport Through Nanoslits]. Novak, B.; Xia, K.; Moldovan, D.; Nikitopoulos, D.; Soper, S. In #emph[APS March Meeting]; 2011.
 
-    - Opening\/Closing Dynamics and Subunit Communication in Biotin Carboxylase. #emph[Novak, B.]; Moldovan, D.; Waldrop, G. L.; de Queiroz, M. S. In Southwest & Southeastern Regional Meeting of the ACS; 2010.
+    - #strong[Opening\/Closing Dynamics and Subunit Communication in Biotin Carboxylase]. Novak, B.; Moldovan, D.; Waldrop, G. L.; de Queiroz, M. S. In #emph[Southwest & Southeastern Regional Meeting of the ACS]; 2010.
 
-    - Molecular Dynamics Simulations of the Transport of Single DNA Nucleotides Through Nanochannels. #emph[Novak, B.]; Moldovan, D.; Nikitopoulos, D.; Soper, S. In APS March Meeting; 2010.
+    - #strong[Molecular Dynamics Simulations of the Transport of Single DNA Nucleotides Through Nanochannels]. Novak, B.; Moldovan, D.; Nikitopoulos, D.; Soper, S. In #emph[APS March Meeting]; 2010.
 
-    - Applying a Thermodynamic Model to Predict the Size of Surface Indentations That Affect Bubble Nucleation. #emph[Novak, B.]; Maginn, E. J.; McCready, M. J. In AIChE Annual Meeting; 2007.
+    - #strong[Applying a Thermodynamic Model to Predict the Size of Surface Indentations That Affect Bubble Nucleation]. Novak, B.; Maginn, E. J.; McCready, M. J. In #emph[AIChE Annual Meeting]; 2007.
 
-    - Molecular Dynamics Investigation of Bubble Nucleation at a Solid Surface. #emph[Novak, B.]; Maginn, E. J.; McCready, M. J. In Midwest Thermodynamics and Statistical Mechanics Conference; 2006.
+    - #strong[Molecular Dynamics Investigation of Bubble Nucleation at a Solid Surface]. Novak, B.; Maginn, E. J.; McCready, M. J. In #emph[Midwest Thermodynamics and Statistical Mechanics Conference]; 2006.
 
-    - Effects of Geometric Defects on Superheated Heterogeneous Bubble Nucleation: A Molecular Dynamics Study. #emph[Novak, B.]; Maginn, E. J.; McCready, M. J. In AIChE Annual Meeting; 2006.
+    - #strong[Effects of Geometric Defects on Superheated Heterogeneous Bubble Nucleation: A Molecular Dynamics Study]. Novak, B.; Maginn, E. J.; McCready, M. J. In #emph[AIChE Annual Meeting]; 2006.
 
-    - Superheated Homogeneous and Heterogeneous Bubble Nucleation Rates Using NPT and NPzz T Molecular Dynamics: Effects of Surface Interactions. #emph[Novak, B.]; Maginn, E. J.; McCready, M. J. In AIChE Annual Meeting; 2005.
+    - #strong[Superheated Homogeneous and Heterogeneous Bubble Nucleation Rates Using NPT and NPzz T Molecular Dynamics: Effects of Surface Interactions]. Novak, B.; Maginn, E. J.; McCready, M. J. In #emph[AIChE Annual Meeting]; 2005.
 
   ],
 )
@@ -361,15 +361,15 @@
   [
   ],
   main-column-second-row: [
-    - Insights into the Opening and Closing Dynamics of Biotin Carboxylase. #emph[Novak, B.]; Moldovan, D.; Waldrop, G.; de Queiroz, M. In APS March Meeting; 2010.
+    - #strong[Insights into the Opening and Closing Dynamics of Biotin Carboxylase]. Novak, B.; Moldovan, D.; Waldrop, G.; de Queiroz, M. In #emph[APS March Meeting]; 2010.
 
-    - Opening and Closing of Biotin Carboxylase: Free Energies and Mean First Passage Times. #emph[Novak, B.]; Moldovan, D.; Waldrop, G.; de Queiroz, M. In Mardi Gras Conference; 2010.
+    - #strong[Opening and Closing of Biotin Carboxylase: Free Energies and Mean First Passage Times]. Novak, B.; Moldovan, D.; Waldrop, G.; de Queiroz, M. In #emph[Mardi Gras Conference]; 2010.
 
-    - Molecular Dynamics Simulations for Calculation of Times of Flight of Single DNA Nucleotides Driven through Nanochannels. #emph[Novak, B.]; Moldovan, D.; Nikitopoulos, D.; Soper, S. In Mardi Gras Conference; 2010.
+    - #strong[Molecular Dynamics Simulations for Calculation of Times of Flight of Single DNA Nucleotides Driven through Nanochannels]. Novak, B.; Moldovan, D.; Nikitopoulos, D.; Soper, S. In #emph[Mardi Gras Conference]; 2010.
 
-    - MD Simulations of DNA Mononucleotide Transport through Nanochannels. #emph[Novak, B.]; Lin, J.; Moldovan, D.; Jha, S.; Soper, S.; Nikitopoulos, D. In 21st EPSCoR National Conference; 2009.
+    - #strong[MD Simulations of DNA Mononucleotide Transport through Nanochannels]. Novak, B.; Lin, J.; Moldovan, D.; Jha, S.; Soper, S.; Nikitopoulos, D. In #emph[21st EPSCoR National Conference]; 2009.
 
-    - Umbrella Sampling Simulations of the Closure of Biotin Carboxylase. #emph[Novak, B.]; Moldovan, D.; Waldrop, G.; de Queiroz, M. In International Conference on Multiscale Materials Modeling; 2008.
+    - #strong[Umbrella Sampling Simulations of the Closure of Biotin Carboxylase]. Novak, B.; Moldovan, D.; Waldrop, G.; de Queiroz, M. In #emph[International Conference on Multiscale Materials Modeling]; 2008.
 
   ],
 )
@@ -382,54 +382,54 @@
   [
   ],
   main-column-second-row: [
-    - Molecular Dynamics Simulation Study of the Effect of Lignin Dimers on the Gel to Liquid-Crystalline Transition Temperature in DPPC Bilayers. Tong, X.; Maradipour, M.; #emph[Novak, B.]; Knutson, B.; Rankin, S.; Lynn, B.; Moldovan, D. In ACS Spring National Meeting; 2019.
+    - #strong[Molecular Dynamics Simulation Study of the Effect of Lignin Dimers on the Gel to Liquid-Crystalline Transition Temperature in DPPC Bilayers]. Tong, X.; Maradipour, M.; Novak, B.; Knutson, B.; Rankin, S.; Lynn, B.; Moldovan, D. In #emph[ACS Spring National Meeting]; 2019.
 
-    - Phase Field Modeling of Rapid Solidification of Ti-Ni Alloy Parameterized Using Interfacial Properties Calculated from Atomistic Simulations. Kavousi, S.; #emph[Novak, B.]; Moldovan, D. In MRS Fall Meeting; 2019.
+    - #strong[Phase Field Modeling of Rapid Solidification of Ti-Ni Alloy Parameterized Using Interfacial Properties Calculated from Atomistic Simulations]. Kavousi, S.; Novak, B.; Moldovan, D. In #emph[MRS Fall Meeting]; 2019.
 
-    - Combined Molecular Dynamics and Phase Field Simulation Study of Directional Solidification of NiTi Alloy. Kavousi, S.; #emph[Novak, B.]; Moldovan, D. In TMS Annual Meeting & Exhibition; 2019.
+    - #strong[Combined Molecular Dynamics and Phase Field Simulation Study of Directional Solidification of NiTi Alloy]. Kavousi, S.; Novak, B.; Moldovan, D. In #emph[TMS Annual Meeting & Exhibition]; 2019.
 
-    - Molecular Dynamics Simulation Study of Alpha-Tocopherol Interaction with Lipid Bilayers. Kavousi, S.; #emph[Novak, B.]; Moldovan, D. In ACS Spring National Meeting; 2018.
+    - #strong[Molecular Dynamics Simulation Study of Alpha-Tocopherol Interaction with Lipid Bilayers]. Kavousi, S.; Novak, B.; Moldovan, D. In #emph[ACS Spring National Meeting]; 2018.
 
-    - Ab Initio Calculations of Transport in Titanium and Aluminum Mixtures. Walker, N.; #emph[Novak, B.]; Tam, K. M.; Moldovan, D.; Jarrell, M. In APS March Meeting; 2017.
+    - #strong[Ab Initio Calculations of Transport in Titanium and Aluminum Mixtures]. Walker, N.; Novak, B.; Tam, K. M.; Moldovan, D.; Jarrell, M. In #emph[APS March Meeting]; 2017.
 
-    - Finite Size Scaling of the First Order Transition of Molecular Systems. Tam, K. M.; #emph[Novak, B.]; Walker, N.; Moldovan, D.; Jarrell, M. In APS March Meeting; 2017.
+    - #strong[Finite Size Scaling of the First Order Transition of Molecular Systems]. Tam, K. M.; Novak, B.; Walker, N.; Moldovan, D.; Jarrell, M. In #emph[APS March Meeting]; 2017.
 
-    - Measurement and Calculation of Liquid Ti Alloy Properties with Application to 3D Printing. Raush, J.; #emph[Novak, B.]; Zhang, X.; Moldovan, D.; Meng, W.; Guo, S. In 4th World Congress on Integrated Computational Materials Engineering; 2017.
+    - #strong[Measurement and Calculation of Liquid Ti Alloy Properties with Application to 3D Printing]. Raush, J.; Novak, B.; Zhang, X.; Moldovan, D.; Meng, W.; Guo, S. In #emph[4th World Congress on Integrated Computational Materials Engineering]; 2017.
 
-    - Self-Assemblies of Novel Molecules, VECAR. Shrestha, B.; Kim, H.-Y.; Lee, S.; #emph[Novak, B.]; Moldovan, D. In APS March Meeting; 2015.
+    - #strong[Self-Assemblies of Novel Molecules, VECAR]. Shrestha, B.; Kim, H.-Y.; Lee, S.; Novak, B.; Moldovan, D. In #emph[APS March Meeting]; 2015.
 
-    - Investigation of Linear Peptide Analogs Self-Assembly and Interaction with DPPC and DPPC\/DPPS Lipid Bilayers: A Molecular Dynamics Simulation Study. #emph[Novak, B.]; Lin, J.; Moldovan, D. In The Central and Eastern European Conference on Health and the Environment; 2014.
+    - #strong[Investigation of Linear Peptide Analogs Self-Assembly and Interaction with DPPC and DPPC\/DPPS Lipid Bilayers: A Molecular Dynamics Simulation Study]. Novak, B.; Lin, J.; Moldovan, D. In #emph[The Central and Eastern European Conference on Health and the Environment]; 2014.
 
-    - Molecular Dynamics Simulation of Electrically Driven Single DNA Nucleotides through Nanoslits. Xia, K.; Lin, J.; Nikitopoulos, D.; Moldovan, D. In ACS Spring National Meeting; 2013.
+    - #strong[Molecular Dynamics Simulation of Electrically Driven Single DNA Nucleotides through Nanoslits]. Xia, K.; Lin, J.; Nikitopoulos, D.; Moldovan, D. In #emph[ACS Spring National Meeting]; 2013.
 
-    - Molecular Dynamics Simulation Study of Bile Salt Aggregation and Interaction with Vitamin E. Lin, J.; #emph[Novak, B.]; Moldovan, D. In ACS Spring National Meeting; 2013.
+    - #strong[Molecular Dynamics Simulation Study of Bile Salt Aggregation and Interaction with Vitamin E]. Lin, J.; Novak, B.; Moldovan, D. In #emph[ACS Spring National Meeting]; 2013.
 
-    - MD Simulation Study of the Effect of Electric Field on the Dynamics of DNA Nucleotides in Hydrophobic Nanoslits. Xia, K.; #emph[Novak, B.]; Moldovan, D.; Nikitopoulos, D.; Soper, S. In ACS Spring National Meeting; 2012.
+    - #strong[MD Simulation Study of the Effect of Electric Field on the Dynamics of DNA Nucleotides in Hydrophobic Nanoslits]. Xia, K.; Novak, B.; Moldovan, D.; Nikitopoulos, D.; Soper, S. In #emph[ACS Spring National Meeting]; 2012.
 
-    - Atomistic Simulation Study of Single DNA Nucleotide Transport through Nanoslits. #emph[Novak, B.]; Xia, K.; Nikitopoulos, D.; Soper, S.; Moldovan, D. In ACS Spring National Meeting; 2012.
+    - #strong[Atomistic Simulation Study of Single DNA Nucleotide Transport through Nanoslits]. Novak, B.; Xia, K.; Nikitopoulos, D.; Soper, S.; Moldovan, D. In #emph[ACS Spring National Meeting]; 2012.
 
-    - Molecular Dynamics Simulation of Adsorption and Positioning of Vitamin E in DMPC Lipid Bilayers: Implication for Their Antioxidant Inhibition. #emph[Novak, B.]; Lin, J.; Moldovan, D. In Colloids and Nanomedicine; 2012.
+    - #strong[Molecular Dynamics Simulation of Adsorption and Positioning of Vitamin E in DMPC Lipid Bilayers: Implication for Their Antioxidant Inhibition]. Novak, B.; Lin, J.; Moldovan, D. In #emph[Colloids and Nanomedicine]; 2012.
 
-    - Molecular Dynamics Simulation of Bile Salts Micelle Self-Assembly in Aqueous Solutions. Lin, J.; #emph[Novak, B.]; Moldovan, D. In ACS Spring National Meeting; 2012.
+    - #strong[Molecular Dynamics Simulation of Bile Salts Micelle Self-Assembly in Aqueous Solutions]. Lin, J.; Novak, B.; Moldovan, D. In #emph[ACS Spring National Meeting]; 2012.
 
-    - Molecular Dynamics Simulation Study of Structural Changes and Pore Formation in Phospholipid Bilayers in the Presence of Dimethylsulfoxide. Moldovan, D.; Alapati, R.; #emph[Novak, B.]; Devireddy, R. In APS March Meeting; 2010.
+    - #strong[Molecular Dynamics Simulation Study of Structural Changes and Pore Formation in Phospholipid Bilayers in the Presence of Dimethylsulfoxide]. Moldovan, D.; Alapati, R.; Novak, B.; Devireddy, R. In #emph[APS March Meeting]; 2010.
 
-    - Molecular Dynamics Simulations of the Movement of Single DNA Nucleotides through Nanoslits. #emph[Novak, B.]; Xia, K.; Moldovan, D.; Nikitopoulos, D.; Soper, S. In Southwest & Southeastern Regional Meeting of the ACS; 2010.
+    - #strong[Molecular Dynamics Simulations of the Movement of Single DNA Nucleotides through Nanoslits]. Novak, B.; Xia, K.; Moldovan, D.; Nikitopoulos, D.; Soper, S. In #emph[Southwest & Southeastern Regional Meeting of the ACS]; 2010.
 
-    - Molecular Dynamics Simulation of Self-Assembly of Span80 into Micelles and Their Interaction with Vitamin E. Lao, J.; Lin, J.; Xia, K.; Sabliov, C.; Moldovan, D. In Mardi Gras Conference; 2010.
+    - #strong[Molecular Dynamics Simulation of Self-Assembly of Span80 into Micelles and Their Interaction with Vitamin E]. Lao, J.; Lin, J.; Xia, K.; Sabliov, C.; Moldovan, D. In #emph[Mardi Gras Conference]; 2010.
 
-    - Transport of Single Molecules through Nanochannels: A Novel Approach to DNA Sequencing. Chantiwas, R.; Hupert, M.; Lopez, J.; Datta, P.; Gottert, J.; #emph[Novak, B.]; Moldovan, D.; Jha, S.; Park, S.; Murphy, M.; et al. In International Conference on Miniaturized Systems for Chemistry and Life Sciences; 2009.
+    - #strong[Transport of Single Molecules through Nanochannels: A Novel Approach to DNA Sequencing]. Chantiwas, R.; Hupert, M.; Lopez, J.; Datta, P.; Gottert, J.; Novak, B.; Moldovan, D.; Jha, S.; Park, S.; Murphy, M.; et al. In #emph[International Conference on Miniaturized Systems for Chemistry and Life Sciences]; 2009.
 
   ],
 )
 
 == Peer Reviewing
 
-- Improved kinetic description of fast relaxation of cylindrical micelles, Physica A, 2018-10-11
+- #strong[Improved kinetic description of fast relaxation of cylindrical micelles], #emph[Physica A], 2018-10-11
 
-- Shuffled lipidation pattern and degree of lipidation determines the membrane interaction behavior of a linear cationic membrane-active peptide, Mol. Pharm., 2018-04-29
+- #strong[Shuffled lipidation pattern and degree of lipidation determines the membrane interaction behavior of a linear cationic membrane-active peptide], #emph[Mol. Pharm.], 2018-04-29
 
-- Rapid Transport of Deformation-Tuned Nanoparticles across Biological Hydrogels and Cellular Barriers, Nat. Commun., 2017-12-05
+- #strong[Rapid Transport of Deformation-Tuned Nanoparticles across Biological Hydrogels and Cellular Barriers], #emph[Nat. Commun.], 2017-12-05
 
 == Leadership and Teaching
 

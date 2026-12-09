@@ -443,7 +443,7 @@
 
   ],
   main-column-second-row: [
-    - 7 graduate students
+    - 8 graduate students
 
     - 10 undergraduate students
 

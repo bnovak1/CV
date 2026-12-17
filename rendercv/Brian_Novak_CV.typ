@@ -17,11 +17,11 @@
   page-show-footer: true,
   page-show-top-note: true,
   colors-body: rgb(0, 0, 0),
-  colors-name: rgb(0, 79, 144),
-  colors-headline: rgb(0, 79, 144),
-  colors-connections: rgb(0, 79, 144),
-  colors-section-titles: rgb(0, 79, 144),
-  colors-links: rgb(0, 79, 144),
+  colors-name: rgb(0, 100, 0),
+  colors-headline: rgb(0, 100, 0),
+  colors-connections: rgb(0, 100, 0),
+  colors-section-titles: rgb(0, 100, 0),
+  colors-links: rgb(0, 0, 0),
   colors-footer: rgb(128, 128, 128),
   colors-top-note: rgb(128, 128, 128),
   typography-line-spacing: 0.35em,
@@ -59,7 +59,7 @@
   header-connections-space-between-connections: 0.5cm,
   section-titles-type: "with_full_line",
   section-titles-line-thickness: 0.5pt,
-  section-titles-space-above: 0.3cm,
+  section-titles-space-above: 0.4cm,
   section-titles-space-below: 0.3cm,
   sections-allow-page-break: true,
   sections-space-between-text-based-entries: 0.3em,
@@ -81,7 +81,7 @@
   date: datetime(
     year: 2026,
     month: 12,
-    day: 16,
+    day: 17,
   ),
 )
 
@@ -253,53 +253,53 @@
 
 == Publications
 
-- #strong[Unraveling the Role of Charge Patterning in the Micellar Structure of Sequence-Defined Amphiphilic Peptoid Oligomers by Molecular Dynamics Simulations]. Tsai, E.; Gallage Dona, H. K.; Tong, X.; Du, P.; Novak, B.; David, R.; Rick, S. W.; Zhang, D.; Kumar, R. #emph[Macromolecules] 2022, 55, 5197–5212.
+- #strong[#link("https://doi.org/10.1021/acs.macromol.2c00141")[Unraveling the Role of Charge Patterning in the Micellar Structure of Sequence-Defined Amphiphilic Peptoid Oligomers by Molecular Dynamics Simulations]]. Tsai, E.; Gallage Dona, H. K.; Tong, X.; Du, P.; Novak, B.; David, R.; Rick, S. W.; Zhang, D.; Kumar, R. #emph[Macromolecules] 2022, 55, 5197–5212.
 
-- #strong[Complexation of Lignin Dimers with β-cyclodextrin and Binding Stability Analysis by ESI-MS, Isothermal Titration Calorimetry and Molecular Dynamics Simulations]. Dean, K.; Novak, B.; Moradipour, M.; Tong, X.; Moldovan, D.; Knutson, B. L.; Rankin, S. E.; Lynn, B. #emph[J. Phys. Chem. B] 2021, 126, 1655–1667.
+- #strong[#link("https://doi.org/10.1021/acs.jpcb.1c09190")[Complexation of Lignin Dimers with β-cyclodextrin and Binding Stability Analysis by ESI-MS, Isothermal Titration Calorimetry and Molecular Dynamics Simulations]]. Dean, K.; Novak, B.; Moradipour, M.; Tong, X.; Moldovan, D.; Knutson, B. L.; Rankin, S. E.; Lynn, B. #emph[J. Phys. Chem. B] 2021, 126, 1655–1667.
 
-- #strong[A Combined Molecular Dynamics\/Monte Carlo Simulation of Cu Thin Film Growth on TiN Substrates: Illustration of Growth Mechanisms and Comparison with Experiments]. Namakian, R.; Novak, B. R.; Zhang, X.; Jin Meng, W.; Moldovan, D. #emph[Appl. Surf. Sci.] 2021, 151013.
+- #strong[#link("https://doi.org/10.1016/j.apsusc.2021.151013")[A Combined Molecular Dynamics\/Monte Carlo Simulation of Cu Thin Film Growth on TiN Substrates: Illustration of Growth Mechanisms and Comparison with Experiments]]. Namakian, R.; Novak, B. R.; Zhang, X.; Jin Meng, W.; Moldovan, D. #emph[Appl. Surf. Sci.] 2021, 151013.
 
-- #strong[Interaction of Lignin Dimers with Model Cell Membranes: A Quartz Crystal Microbalance and Molecular Dynamics Simulation Study]. Moradipour, M.; Tong, X.; Novak, B.; Kamali, P.; Asare, S. O.; Lynn, B. C.; Moldovan, D.; Rankin, S. E.; Knutson, B. L. #emph[Biointerphases] 2021, 16 (4), 041003.
+- #strong[#link("https://doi.org/10.1116/6.0001029")[Interaction of Lignin Dimers with Model Cell Membranes: A Quartz Crystal Microbalance and Molecular Dynamics Simulation Study]]. Moradipour, M.; Tong, X.; Novak, B.; Kamali, P.; Asare, S. O.; Lynn, B. C.; Moldovan, D.; Rankin, S. E.; Knutson, B. L. #emph[Biointerphases] 2021, 16 (4), 041003.
 
-- #strong[Molecular Dynamics Simulation Study of the Positioning and Dynamics of α-Tocopherol in Phospholipid Bilayers]. Kavousi, S.; Novak, B.; Tong, X.; Moldovan, D. #emph[Eur. Biophys. J.] 2021.
+- #strong[#link("https://rdcu.be/clAtY")[Molecular Dynamics Simulation Study of the Positioning and Dynamics of α-Tocopherol in Phospholipid Bilayers]]. Kavousi, S.; Novak, B.; Tong, X.; Moldovan, D. #emph[Eur. Biophys. J.] 2021.
 
-- #strong[Quantitative Prediction of Rapid Solidification by Integrated Atomistic and Phase-Field Modeling]. Kavousi, S.; Novak, B. R.; Moldovan, D.; Asle Zaeem, M. #emph[Acta Mater.] 2021, 211, 116885.
+- #strong[#link("https://doi.org/10.1016/j.actamat.2021.116885")[Quantitative Prediction of Rapid Solidification by Integrated Atomistic and Phase-Field Modeling]]. Kavousi, S.; Novak, B. R.; Moldovan, D.; Asle Zaeem, M. #emph[Acta Mater.] 2021, 211, 116885.
 
-- #strong[Single Nucleotides Moving Through Nanoslits Composed of Self-Assembled Monolayers via Equilibrium and Nonequilibrium Molecular Dynamics]. Tong, X.; Novak, B.; Kavousi, S.; Moldovan, D. #emph[J. Phys. Chem. B] 2021, 125 (4), 1259–1270.
+- #strong[#link("https://doi.org/10.1021/acs.jpcb.0c07797")[Single Nucleotides Moving Through Nanoslits Composed of Self-Assembled Monolayers via Equilibrium and Nonequilibrium Molecular Dynamics]]. Tong, X.; Novak, B.; Kavousi, S.; Moldovan, D. #emph[J. Phys. Chem. B] 2021, 125 (4), 1259–1270.
 
-- #strong[Interface Kinetics of Rapid Solidification of Binary Alloys by Atomistic Simulations: Application to Ti-Ni Alloys]. Kavousi, S.; Novak, B. R.; Hoyt, J.; Moldovan, D. #emph[Comput. Mater. Sci.] 2020, 184, 109854.
+- #strong[#link("https://doi.org/10.1016/j.commatsci.2020.109854")[Interface Kinetics of Rapid Solidification of Binary Alloys by Atomistic Simulations: Application to Ti-Ni Alloys]]. Kavousi, S.; Novak, B. R.; Hoyt, J.; Moldovan, D. #emph[Comput. Mater. Sci.] 2020, 184, 109854.
 
-- #strong[Experimental and Molecular Dynamics Simulation Study of the Effects of Lignin Dimers on the Gel-to-Fluid Phase Transition in DPPC Bilayers]. Tong, X.; Moradipour, M.; Novak, B.; Kamali, P.; Asare, S. O.; Knutson, B. L.; Rankin, S. E.; Lynn, B. C.; Moldovan, D. #emph[J. Phys. Chem. B] 2019, 123 (39), 8247–8260.
+- #strong[#link("https://doi.org/10.1021/acs.jpcb.9b05525")[Experimental and Molecular Dynamics Simulation Study of the Effects of Lignin Dimers on the Gel-to-Fluid Phase Transition in DPPC Bilayers]]. Tong, X.; Moradipour, M.; Novak, B.; Kamali, P.; Asare, S. O.; Knutson, B. L.; Rankin, S. E.; Lynn, B. C.; Moldovan, D. #emph[J. Phys. Chem. B] 2019, 123 (39), 8247–8260. #link("https://par.nsf.gov/servlets/purl/10149222")[Open Version]
 
-- #strong[Modified Embedded-Atom Method Potential for High-Temperature Crystal-Melt Properties of Ti–Ni Alloys and Its Application to Phase Field Simulation of Solidification]. Kavousi, S.; Novak, B. R.; Baskes, M. I.; Zaeem, M. A.; Moldovan, D. #emph[Modelling Simul. Mater. Sci. Eng.] 2019, 28 (1), 015006.
+- #strong[#link("https://doi.org/10.1088/1361-651X/ab580c")[Modified Embedded-Atom Method Potential for High-Temperature Crystal-Melt Properties of Ti–Ni Alloys and Its Application to Phase Field Simulation of Solidification]]. Kavousi, S.; Novak, B. R.; Baskes, M. I.; Zaeem, M. A.; Moldovan, D. #emph[Modelling Simul. Mater. Sci. Eng.] 2019, 28 (1), 015006. #link("https://par.nsf.gov/servlets/purl/10208355")[Open Version]
 
-- #strong[Rapid Microwave-Assisted Biomass Delignification and Lignin Depolymerization in Deep Eutectic Solvents]. Muley, P. D.; Mobley, J. K.; Tong, X.; Novak, B.; Stevens, J.; Moldovan, D.; Shi, J.; Boldor, D. #emph[Energy Convers. Manag.] 2019, 196, 1080–1088.
+- #strong[#link("https://doi.org/10.1016/j.enconman.2019.06.070")[Rapid Microwave-Assisted Biomass Delignification and Lignin Depolymerization in Deep Eutectic Solvents]]. Muley, P. D.; Mobley, J. K.; Tong, X.; Novak, B.; Stevens, J.; Moldovan, D.; Shi, J.; Boldor, D. #emph[Energy Convers. Manag.] 2019, 196, 1080–1088. #link("https://www.sciencedirect.com/science/article/am/pii/S0196890419307411")[Open Version]
 
-- #strong[Combined Molecular Dynamics and Phase Field Simulation Investigations of Crystal-Melt Interfacial Properties and Dendritic Solidification of Highly Undercooled Titanium]. Kavousi, S.; Novak, B. R.; Zaeem, M. A.; Moldovan, D. #emph[Comput. Mater. Sci.] 2019, 163, 218–229.
+- #strong[#link("https://doi.org/10.1016/j.commatsci.2019.03.024")[Combined Molecular Dynamics and Phase Field Simulation Investigations of Crystal-Melt Interfacial Properties and Dendritic Solidification of Highly Undercooled Titanium]]. Kavousi, S.; Novak, B. R.; Zaeem, M. A.; Moldovan, D. #emph[Comput. Mater. Sci.] 2019, 163, 218–229. #link("https://ipfs.io/ipfs/QmTY7FGs5p6zrExjUZ5bBpLohWdkmvvgtXZj1JuF9vV8Ay?filename=Combined_molecular_dynamics_and_phase_field_simulation_investigations_of_crystal-melt_interfacial_properties_and_dendritic_solidification_of_highly_undercooled_titanium.pdf")[Open Version]
 
-- #strong[Identifying Structural Changes with Unsupervised Machine Learning Methods]. Walker, N.; Tam, K.-M.; Novak, B.; Jarrell, M. #emph[Phys. Rev. E] 2018, 98 (5), 053305.
+- #strong[#link("https://doi.org/10.1103/PhysRevE.98.053305")[Identifying Structural Changes with Unsupervised Machine Learning Methods]]. Walker, N.; Tam, K.-M.; Novak, B.; Jarrell, M. #emph[Phys. Rev. E] 2018, 98 (5), 053305.
 
-- #strong[The Role of the Asymmetric Bolaamphiphilic Character of VECAR on the Kinetic and Structural Aspects of Its Self-Assembly: A Molecular Dynamics Simulation Study]. Kim, H.-Y.; Novak, B. R.; Shrestha, B.; Lee, S. E.; Moldovan, D. #emph[Colloids Surf. Physicochem. Eng. Asp.] 2017, 523, 9–18.
+- #strong[#link("https://doi.org/10.1016/j.colsurfa.2017.03.060")[The Role of the Asymmetric Bolaamphiphilic Character of VECAR on the Kinetic and Structural Aspects of Its Self-Assembly: A Molecular Dynamics Simulation Study]]. Kim, H.-Y.; Novak, B. R.; Shrestha, B.; Lee, S. E.; Moldovan, D. #emph[Colloids Surf. Physicochem. Eng. Asp.] 2017, 523, 9–18.
 
-- #strong[Electrophoretic Transport of Single DNA Nucleotides Through Nanoslits: A Molecular Dynamics Simulation Study]. Xia, K.; Novak, B. R.; Weerakoon-Ratnayake, K. M.; Soper, S. A.; Nikitopoulos, D. E.; Moldovan, D. #emph[J. Phys. Chem. B] 2015, 119 (35), 11443–11458.
+- #strong[#link("https://doi.org/10.1021/acs.jpcb.5b02798")[Electrophoretic Transport of Single DNA Nucleotides Through Nanoslits: A Molecular Dynamics Simulation Study]]. Xia, K.; Novak, B. R.; Weerakoon-Ratnayake, K. M.; Soper, S. A.; Nikitopoulos, D. E.; Moldovan, D. #emph[J. Phys. Chem. B] 2015, 119 (35), 11443–11458.
 
-- #strong[Cellular Fate of Delivery Systems and Entrapped Bioactives]. Sabliov, C. M.; Moldovan, D.; Novak, B.; Borel, T.; Whaley, M. In #emph[Nanotechnology and Functional Foods: Effective Delivery of Bioactive Ingredients]; Sabliov, C. M., Chen, H., Yada, R., Eds.; Wiley-Blackwell, 2015; pp 35–51.
+- #strong[#link("https://www.wiley.com/en-us/Nanotechnology+and+Functional+Foods%3A+Effective+Delivery+of+Bioactive+Ingredients-p-9781118462201")[Cellular Fate of Delivery Systems and Entrapped Bioactives]]. Sabliov, C. M.; Moldovan, D.; Novak, B.; Borel, T.; Whaley, M. In #emph[Nanotechnology and Functional Foods: Effective Delivery of Bioactive Ingredients]; Sabliov, C. M., Chen, H., Yada, R., Eds.; Wiley-Blackwell, 2015; pp 35–51.
 
-- #strong[Distinguishing Single DNA Nucleotides Based on Their Times of Flight through Nanoslits: A Molecular Dynamics Simulation Study]. Novak, B. R.; Moldovan, D.; Nikitopoulos, D. E.; Soper, S. A. #emph[J. Phys. Chem. B] 2013, 117 (12), 3271–3279.
+- #strong[#link("https://doi.org/10.1021/jp309486c")[Distinguishing Single DNA Nucleotides Based on Their Times of Flight through Nanoslits: A Molecular Dynamics Simulation Study]]. Novak, B. R.; Moldovan, D.; Nikitopoulos, D. E.; Soper, S. A. #emph[J. Phys. Chem. B] 2013, 117 (12), 3271–3279.
 
-- #strong[Molecular Dynamics Simulation Study of the Effect of DMSO on Structural and Permeation Properties of DMPC Lipid Bilayers]. Lin, J.; Novak, B.; Moldovan, D. #emph[J. Phys. Chem. B] 2012, 116, 1299–1308.
+- #strong[#link("https://doi.org/10.1021/jp208145b")[Molecular Dynamics Simulation Study of the Effect of DMSO on Structural and Permeation Properties of DMPC Lipid Bilayers]]. Lin, J.; Novak, B.; Moldovan, D. #emph[J. Phys. Chem. B] 2012, 116, 1299–1308.
 
-- #strong[Behavior of the ATP Grasp Domain of Biotin Carboxylase Monomers and Dimers Studied Using Molecular Dynamics Simulations]. Novak, B. R.; Moldovan, D.; Waldrop, G. L.; de Queiroz, M. S. #emph[Proteins: Struct. Funct. Bioinform.] 2011, 79, 622–632.
+- #strong[#link("https://doi.org/10.1002/prot.22910")[Behavior of the ATP Grasp Domain of Biotin Carboxylase Monomers and Dimers Studied Using Molecular Dynamics Simulations]]. Novak, B. R.; Moldovan, D.; Waldrop, G. L.; de Queiroz, M. S. #emph[Proteins: Struct. Funct. Bioinform.] 2011, 79, 622–632.
 
-- #strong[Umbrella Sampling Simulations of Biotin Carboxylase: Is a Structure with an Open ATP Grasp Domain Stable in Solution?] Novak, B. R.; Moldovan, D.; Waldrop, G. L.; de Queiroz, M. S. #emph[J. Phys. Chem. B] 2009, 113 (30), 10097–10103.
+- #strong[#link("https://doi.org/10.1021/jp810650q")[Umbrella Sampling Simulations of Biotin Carboxylase: Is a Structure with an Open ATP Grasp Domain Stable in Solution?]]. Novak, B. R.; Moldovan, D.; Waldrop, G. L.; de Queiroz, M. S. #emph[J. Phys. Chem. B] 2009, 113 (30), 10097–10103.
 
-- #strong[An Atomistic Simulation Study of the Role of Asperities and Indentations on Heterogeneous Bubble Nucleation]. Novak, B. R.; Maginn, E. J.; McCready, M. J. #emph[J. Heat Trans.-T. ASME] 2008, 130.
+- #strong[#link("https://doi.org/10.1115/1.2818771")[An Atomistic Simulation Study of the Role of Asperities and Indentations on Heterogeneous Bubble Nucleation]]. Novak, B. R.; Maginn, E. J.; McCready, M. J. #emph[J. Heat Trans.-T. ASME] 2008, 130.
 
-- #strong[Comparison of Heterogeneous and Homogeneous Bubble Nucleation Using Molecular Simulations]. Novak, B. R.; Maginn, E. J.; McCready, M. J. #emph[Phys. Rev. B] 2007, 75.
+- #strong[#link("https://doi.org/10.1103/PhysRevB.75.085413")[Comparison of Heterogeneous and Homogeneous Bubble Nucleation Using Molecular Simulations]]. Novak, B. R.; Maginn, E. J.; McCready, M. J. #emph[Phys. Rev. B] 2007, 75.
 
-- #strong[Diffusion and Reactivity of Ruthenium (II) Tris(Bipyridine) and Cobalt (II) Tris(Bipyridine) in Organically Modified Silicates]. Collinson, M. M.; Novak, B. #emph[J. Sol-Gel Sci. Technol.] 2002, 23, 215–220.
+- #strong[#link("https://doi.org/10.1023/A:1013966629311")[Diffusion and Reactivity of Ruthenium (II) Tris(Bipyridine) and Cobalt (II) Tris(Bipyridine) in Organically Modified Silicates]]. Collinson, M. M.; Novak, B. #emph[J. Sol-Gel Sci. Technol.] 2002, 23, 215–220.
 
-- #strong[Electrochemiluminescence of Ruthenium(II) Tris(Bipyridine) Encapsulated in Sol–Gel Glasses]. Collinson, M. M.; Novak, B.; Martin, S. A.; Taussig, J. S. #emph[Anal. Chem.] 2000, 72 (13), 2914–2918.
+- #strong[#link("https://doi.org/10.1021/ac9913208")[Electrochemiluminescence of Ruthenium(II) Tris(Bipyridine) Encapsulated in Sol–Gel Glasses]]. Collinson, M. M.; Novak, B.; Martin, S. A.; Taussig, J. S. #emph[Anal. Chem.] 2000, 72 (13), 2914–2918.
 
 == Other Research Outputs
 

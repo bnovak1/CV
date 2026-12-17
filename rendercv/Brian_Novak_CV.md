@@ -168,6 +168,9 @@ Jan 1999 – Jan 2001
 
 - **Electrochemiluminescence of Ruthenium(II) Tris(Bipyridine) Encapsulated in Sol–Gel Glasses**. Collinson, M. M.; Novak, B.; Martin, S. A.; Taussig, J. S. *Anal. Chem.* 2000, 72 (13), 2914–2918.
 
+# Other Research Outputs
+- **[Identifying lignin dimer to β-cyclodextrin bound configuration types from molecular dynamics simulations](https://bnovak1.github.io/lignin-cyclodextrin/writing/HDBSCAN_clustering_for_identification_of_states_with_lignin_dimers_bound_to_cyclodextrin_from_molecular_dynamics_simulations/HDBSCAN_clustering_for_identification_of_states_with_lignin_dimers_bound_to_cyclodextrin_from_molecular_dynamics_simulations.html)**. Novak, B. *Online research article*, n.d. Reanalyzed unbiased simulations using three collective variables and HDBSCAN to resolve bound-pose populations.
+
 # Presentations
 ## **Oral - Invited**
 

@@ -81,7 +81,7 @@
   date: datetime(
     year: 2026,
     month: 12,
-    day: 8,
+    day: 16,
   ),
 )
 
@@ -300,6 +300,10 @@
 - #strong[Diffusion and Reactivity of Ruthenium (II) Tris(Bipyridine) and Cobalt (II) Tris(Bipyridine) in Organically Modified Silicates]. Collinson, M. M.; Novak, B. #emph[J. Sol-Gel Sci. Technol.] 2002, 23, 215–220.
 
 - #strong[Electrochemiluminescence of Ruthenium(II) Tris(Bipyridine) Encapsulated in Sol–Gel Glasses]. Collinson, M. M.; Novak, B.; Martin, S. A.; Taussig, J. S. #emph[Anal. Chem.] 2000, 72 (13), 2914–2918.
+
+== Other Research Outputs
+
+- #strong[#link("https://bnovak1.github.io/lignin-cyclodextrin/writing/HDBSCAN_clustering_for_identification_of_states_with_lignin_dimers_bound_to_cyclodextrin_from_molecular_dynamics_simulations/HDBSCAN_clustering_for_identification_of_states_with_lignin_dimers_bound_to_cyclodextrin_from_molecular_dynamics_simulations.html")[Identifying lignin dimer to β-cyclodextrin bound configuration types from molecular dynamics simulations]]. Novak, B. #emph[Online research article], n.d. Reanalyzed unbiased simulations using three collective variables and HDBSCAN to resolve bound-pose populations.
 
 == Presentations
 

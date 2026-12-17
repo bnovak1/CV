@@ -26,7 +26,7 @@ cv:
       area: Chemical Engineering
       degree: B.S.
       date: 2002-05
-    additional_courses_certifications:
+    additional_courses:
     - bullet: "Schrödinger\u2019s Introduction to Molecular Modeling in Drug Discovery (08/2021)"
     - bullet: "Medicinal Chemistry: The Molecular Basis of Drug Discovery (11/2019)"
     - bullet: Associate Data Scientist in Python Track (01/2025)

@@ -136,7 +136,7 @@
   ],
 )
 
-== Additional Courses Certifications
+== Additional Courses
 
 - Schrödinger’s Introduction to Molecular Modeling in Drug Discovery (08\/2021)
 
@@ -303,7 +303,7 @@
 
 == Other Research Outputs
 
-- #strong[#link("https://bnovak1.github.io/lignin-cyclodextrin/writing/HDBSCAN_clustering_for_identification_of_states_with_lignin_dimers_bound_to_cyclodextrin_from_molecular_dynamics_simulations/HDBSCAN_clustering_for_identification_of_states_with_lignin_dimers_bound_to_cyclodextrin_from_molecular_dynamics_simulations.html")[Identifying lignin dimer to β-cyclodextrin bound configuration types from molecular dynamics simulations]]. Novak, B. #emph[Online research article], n.d. Reanalyzed unbiased simulations using three collective variables and HDBSCAN to resolve bound-pose populations.
+- #strong[#link("https://bnovak1.github.io/lignin-cyclodextrin/writing/HDBSCAN_clustering_for_identification_of_states_with_lignin_dimers_bound_to_cyclodextrin_from_molecular_dynamics_simulations/HDBSCAN_clustering_for_identification_of_states_with_lignin_dimers_bound_to_cyclodextrin_from_molecular_dynamics_simulations.html")[Identifying lignin dimer to β-cyclodextrin bound configuration types from molecular dynamics simulations]]. Novak, B. #emph[Online research article], n.d. Reanalyzed unbiased simulations using three collective variables and HDBSCAN to better resolve bound-pose populations.
 
 == Presentations
 
